@@ -1,0 +1,20 @@
+{
+  "name": "sigas_ia",
+  "version": "1.0.0",
+  "description": "Cordova project for the Sigas IA application",
+  "main": "index.js",
+  "scripts": {
+    "build": "cordova build",
+    "android": "cordova run android",
+    "android-release": "cordova build android --release"
+  },
+  "dependencies": {
+    "cordova-android": "^10.1.1"
+  },
+  "cordova": {
+    "platforms": [
+      "android"
+    ],
+    "plugins": {}
+  }
+}
